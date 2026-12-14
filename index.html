@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rakhi Khatri - Data Analyst & UI/UX Designer</title>
+    <meta name="description" content="Rakhi Khatri, final-year computer science student focused on agentic AI, automation and data science. Explore my projects, internships and CV.">
+    <title>Rakhi Khatri | Agentic AI, Automation &amp; Data Science</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
@@ -426,22 +427,29 @@
                 font-size: 2.5rem;
             }
 
-            .nav-links {
-                display: none;
-            }
+            nav { padding: 0.85rem 0; }
+            nav .container { flex-direction: column; align-items: flex-start; gap: 0.65rem; }
+            .nav-links { display: flex; flex-wrap: wrap; gap: 0.6rem 1rem; font-size: 0.9rem; }
+            .container { padding: 0 1rem; }
+            .hero { min-height: auto; padding: 3rem 0; }
+            .cta-buttons .btn { padding: 0.75rem 1rem; }
 
             .stats-grid {
                 grid-template-columns: 1fr;
             }
         }
+        :focus-visible { outline: 2px solid var(--accent-light); outline-offset: 4px; }
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after { animation: none !important; transition: none !important; }
+        }
     </style>
 </head>
 <body>
-    <nav>
+    <nav aria-label="Main navigation">
         <div class="container">
             <div class="logo">RK</div>
             <ul class="nav-links">
-                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="index.html" class="active" aria-current="page">Home</a></li>
                 <li><a href="about.html">About</a></li>
                 <li><a href="skills.html">Skills</a></li>
                 <li><a href="projects.html">Projects</a></li>
@@ -456,28 +464,29 @@
             <div class="hero-content">
                 <div class="hero-text">
                     <h1>Hi, I'm <span class="accent">Rakhi Khatri</span></h1>
-                    <p class="subtitle">Data Analyst & UI/UX Designer</p>
-                    <p>BSCS student at SZABIST University with a passion for transforming data into insights and creating user-centered designs. Awarded 'One of the Best Interns' at Market Brains for analytical excellence.</p>
+                    <p class="subtitle">Agentic AI, Automation &amp; Data Science</p>
+                    <p>Final-year Computer Science student at SZABIST building multi-agent AI workflows, voice-driven applications and data analytics solutions. Named Best Intern of the Batch at Market Brains and part of the second-place team at Hack Day 2026.</p>
                     <div class="cta-buttons">
-                        <a href="contact.html" class="btn btn-primary">Get In Touch</a>
-                        <a href="projects.html" class="btn btn-secondary">View My Work</a>
+                        <a href="projects.html" class="btn btn-primary">View My Work</a>
+                        <a href="Rakhi%20Khatri%20CV.pdf" download="Rakhi_Khatri_CV.pdf" class="btn btn-secondary">Download CV</a>
+                        <a href="contact.html" class="btn btn-secondary">Get In Touch</a>
                     </div>
                 </div>
                 <div class="hero-visual">
                     <div class="visual-card">
-                        <div class="card-icon">📊</div>
-                        <div class="card-title">Data Analysis</div>
-                        <div class="card-description">Power BI dashboards & workforce analytics</div>
+                        <div class="card-icon" aria-hidden="true">🤖</div>
+                        <div class="card-title">Agentic AI</div>
+                        <div class="card-description">LangGraph, LLM workflows &amp; automation</div>
                     </div>
                     <div class="visual-card">
-                        <div class="card-icon">🎨</div>
-                        <div class="card-title">UI/UX Design</div>
-                        <div class="card-description">Figma prototypes & visual design</div>
+                        <div class="card-icon" aria-hidden="true">📊</div>
+                        <div class="card-title">Data Science &amp; Analytics</div>
+                        <div class="card-description">Python, Power BI &amp; data visualization</div>
                     </div>
                     <div class="visual-card">
-                        <div class="card-icon">💻</div>
+                        <div class="card-icon" aria-hidden="true">💻</div>
                         <div class="card-title">Development</div>
-                        <div class="card-description">Full-stack web applications</div>
+                        <div class="card-description">FastAPI &amp; mobile applications</div>
                     </div>
                 </div>
             </div>
@@ -488,28 +497,28 @@
         <div class="container">
             <div class="stats-grid">
                 <div class="stat-card">
-                    <div class="stat-number">7+</div>
-                    <div class="stat-label">Projects Completed</div>
+                    <div class="stat-number">10</div>
+                    <div class="stat-label">Projects &amp; Prototypes</div>
                 </div>
                 <div class="stat-card">
-                    <div class="stat-number">2</div>
+                    <div class="stat-number">3</div>
                     <div class="stat-label">Internships</div>
                 </div>
                 <div class="stat-card">
-                    <div class="stat-number">6+</div>
-                    <div class="stat-label">Certifications</div>
+                    <div class="stat-number">2nd</div>
+                    <div class="stat-label">Hack Day 2026</div>
                 </div>
                 <div class="stat-card">
-                    <div class="stat-number">6th</div>
+                    <div class="stat-number">7th</div>
                     <div class="stat-label">Current Semester</div>
                 </div>
             </div>
 
             <div class="about-preview">
                 <h2>About Me</h2>
-                <p>I'm a Computer Science student at SZABIST University, currently in my 6th semester, with a unique blend of skills in <span class="highlight-text">data analysis</span> and <span class="highlight-text">UI/UX design</span>.</p>
-                <p>My journey has been marked by hands-on experience through internships where I've developed interactive dashboards, created compelling visualizations, and designed user-friendly interfaces. I was recognized as <span class="highlight-text">'One of the Best Interns of the Batch'</span> at Market Brains for my analytical performance.</p>
-                <p>I'm passionate about problem-solving, critical thinking, and creating solutions that make a real impact. Whether it's analyzing complex datasets or designing intuitive user experiences, I bring dedication and creativity to every project.</p>
+                <p>I'm a Computer Science student at SZABIST Karachi, currently in my 7th semester with a CGPA of 3.34/4.00. My focus is <span class="highlight-text">agentic AI, automation and applied data science</span>, supported by software development and creative design.</p>
+                <p>My internships at <span class="highlight-text">SafeX Solutions, Market Brains and Certura</span> have given me experience with team-based AI/ML projects, Power BI analytics and graphic design. I was named Best Intern of the Batch at Market Brains.</p>
+                <p>My final year project, Beacon AI, explores voice-driven accessible e-commerce, while QuestGuardAI uses a multi-agent workflow for civic engagement. I plan to pursue a master's in data science and enjoy building solutions that combine analytical thinking with creativity.</p>
                 <div style="margin-top: 2rem;">
                     <a href="about.html" class="btn btn-primary">Learn More About Me</a>
                 </div>
@@ -522,9 +531,13 @@
             <div class="footer-content">
                 <div class="logo">Rakhi Khatri</div>
                 <div class="social-links">
-                    <a href="https://linkedin.com/in/rakhi-khatri-586463335" target="_blank" class="social-link">💼</a>
-                    <a href="https://github.com/Rakhi-Kahtri" target="_blank" class="social-link">💻</a>
-                    <a href="mailto:khatrirakhi319@gmail.com" class="social-link">📧</a>
+                    <a href="https://linkedin.com/in/rakhi-khatri-586463335" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">💼</a>
+                    <a href="https://github.com/Rakhi-Kahtri" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">💻</a>
+                    <a href="mailto:khatrirakhi319@gmail.com" class="social-link" aria-label="Email">📧</a>
                 </div>
                 <p class="copyright">© 2026 Rakhi Khatri. All rights reserved.</p>
-            </div
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

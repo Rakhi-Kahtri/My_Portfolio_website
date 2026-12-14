@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Selected projects by Rakhi Khatri, including Beacon AI, QuestGuardAI, Hack Day, Power BI dashboards, software development and graphic design.">
     <title>Projects - Rakhi Khatri</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -10,14 +11,14 @@
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <nav>
+    <nav aria-label="Main navigation">
         <div class="container">
             <div class="logo">RK</div>
             <ul class="nav-links">
                 <li><a href="index.html">Home</a></li>
                 <li><a href="about.html">About</a></li>
                 <li><a href="skills.html">Skills</a></li>
-                <li><a href="projects.html" class="active">Projects</a></li>
+                <li><a href="projects.html" class="active" aria-current="page">Projects</a></li>
                 <li><a href="experience.html">Experience</a></li>
                 <li><a href="contact.html">Contact</a></li>
             </ul>
@@ -27,13 +28,72 @@
     <section class="page-header">
         <div class="container">
             <h1 class="page-title">Featured Projects</h1>
-            <p class="page-subtitle">A showcase of my academic and professional work</p>
+            <p class="page-subtitle">AI and automation, data analytics, software development and creative work</p>
         </div>
     </section>
 
     <section class="content-section">
         <div class="container">
-            <div class="projects-grid">
+            <h2 class="project-section-title" id="ai-projects">AI &amp; Automation</h2>
+            <div class="projects-grid" aria-labelledby="ai-projects">
+                <div class="project-card">
+                    <div class="project-image" aria-hidden="true">🎙️</div>
+                    <div class="project-content">
+                        <h3 class="project-title">Beacon AI — Accessible E-Commerce &amp; Voice Assistant</h3>
+                        <p class="project-badge">Final Year Project · In Progress</p>
+                        <p class="project-tech">React Native (Expo) · FastAPI · PostgreSQL · faster-whisper</p>
+                        <p class="project-description">Final year project developing a voice-driven accessible shopping application for blind and low-vision users. My contributions focus on backend development and the voice pipeline.</p>
+                        <div class="project-highlights">
+                            <h4>Highlights:</h4>
+                            <ul>
+                                <li>Implemented and tested speech transcription and voice-based product search</li>
+                                <li>Designed confirmation-based agent workflows for shopping actions</li>
+                                <li>Developing accessible shopping interactions and backend services</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image" aria-hidden="true">🤖</div>
+                    <div class="project-content">
+                        <h3 class="project-title">QuestGuardAI — Multi-Agent Civic Engagement App</h3>
+                        <p class="project-badge">Team Project</p>
+                        <p class="project-tech">LangGraph · Python · FastAPI · Gemini Vision · React Native</p>
+                        <p class="project-description">A civic engagement mobile app using AI to help users complete environmental missions. I worked on the multi-agent backend and mission verification workflow.</p>
+                        <div class="project-highlights">
+                            <h4>Highlights:</h4>
+                            <ul>
+                                <li>Designed a three-agent workflow for mission generation, tips and photo verification</li>
+                                <li>Developed the FastAPI backend and integrated Gemini Vision</li>
+                                <li>Human-in-the-loop parental approval and gamified XP and badge rewards</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image" aria-hidden="true">🎮</div>
+                    <div class="project-content">
+                        <h3 class="project-title">Hack Day Game Prototype</h3>
+                        <p class="project-badge">2nd Place · November 2026</p>
+                        <p class="project-tech">Google AI Studio · AI-Assisted Development · Team Collaboration</p>
+                        <p class="project-description">Co-developed a game during Hack Day in November 2026. The team earned second place, demonstrating rapid prototyping through AI-assisted development.</p>
+                        <div class="project-highlights">
+                            <h4>Highlights:</h4>
+                            <ul>
+                                <li>AI-assisted game creation</li>
+                                <li>Team-based problem-solving and rapid prototyping</li>
+                                <li>Second place at Hack Day 2026</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <h2 class="project-section-title" id="analytics-projects">Data Science &amp; Analytics</h2>
+            <div class="projects-grid" aria-labelledby="analytics-projects">
                 <div class="project-card">
                     <div class="project-image">📊</div>
                     <div class="project-content">
@@ -70,6 +130,10 @@
                     </div>
                 </div>
 
+            </div>
+
+            <h2 class="project-section-title" id="software-projects">Software Development</h2>
+            <div class="projects-grid" aria-labelledby="software-projects">
                 <div class="project-card">
                     <div class="project-image">📱</div>
                     <div class="project-content">
@@ -166,6 +230,28 @@
                     </div>
                 </div>
             </div>
+
+            <h2 class="project-section-title" id="creative-projects">Creative Portfolio</h2>
+            <div class="projects-grid" aria-labelledby="creative-projects">
+                <div class="project-card">
+                    <div class="project-image" aria-hidden="true">🎨</div>
+                    <div class="project-content">
+                        <h3 class="project-title">Graphic Design &amp; Visual Communication</h3>
+                        <p class="project-tech">Canva · Adobe Photoshop · Adobe Illustrator · Figma</p>
+                        <p class="project-description">Creative work from my graphic design internship and course. I enjoy producing visually clear, brand-aligned materials and share selected design work on LinkedIn.</p>
+                        <div class="project-highlights">
+                            <h4>Highlights:</h4>
+                            <ul>
+                                <li>Branded social media posts</li>
+                                <li>Promotional flyers and marketing graphics</li>
+                                <li>Website headers and banners</li>
+                            </ul>
+                        </div>
+                        <a class="btn btn-secondary project-link" href="https://www.linkedin.com/in/rakhi-khatri-586463335" target="_blank" rel="noopener noreferrer" rel="noopener noreferrer">View my design work on LinkedIn</a>
+                    </div>
+                </div>
+
+            </div>
         </div>
     </section>
 
@@ -174,9 +260,9 @@
             <div class="footer-content">
                 <div class="logo">Rakhi Khatri</div>
                 <div class="social-links">
-                    <a href="https://linkedin.com/in/rakhi-khatri-586463335" target="_blank" class="social-link">💼</a>
-                    <a href="https://github.com/Rakhi-Kahtri" target="_blank" class="social-link">💻</a>
-                    <a href="mailto:khatrirakhi319@gmail.com" class="social-link">📧</a>
+                    <a href="https://linkedin.com/in/rakhi-khatri-586463335" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">💼</a>
+                    <a href="https://github.com/Rakhi-Kahtri" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">💻</a>
+                    <a href="mailto:khatrirakhi319@gmail.com" class="social-link" aria-label="Email">📧</a>
                 </div>
                 <p class="copyright">© 2026 Rakhi Khatri. All rights reserved.</p>
             </div>
