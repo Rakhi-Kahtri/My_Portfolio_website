@@ -880,3 +880,91 @@ footer {
 @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* Collaborative project attribution and creative project preview */
+.project-team {
+    color: var(--text-muted);
+    background: rgba(249, 115, 22, 0.08);
+    border-left: 3px solid var(--accent);
+    border-radius: 0.35rem;
+    padding: 0.8rem 1rem;
+    line-height: 1.55;
+}
+.project-team strong { color: var(--accent-light); }
+.brand-preview { padding: 1.25rem; }
+.brand-preview img {
+    display: block;
+    width: 100%;
+    max-width: 550px;
+    height: auto;
+    max-height: 160px;
+    object-fit: contain;
+    border-radius: 0.4rem;
+}
+
+/* NUVEXA design case study — responsive portfolio gallery */
+.design-overview {
+    margin: 2.5rem 0 1rem;
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    gap: 2rem;
+    align-items: start;
+}
+.design-overview h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    margin: 0.5rem 0 1rem;
+}
+.design-overview p:not(.project-badge), .design-note {
+    color: var(--text-muted);
+    line-height: 1.75;
+    margin-bottom: 1rem;
+}
+.design-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2rem;
+}
+.design-card {
+    margin: 0;
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 1rem;
+    overflow: hidden;
+}
+.design-card:first-child { grid-column: 1 / -1; }
+.design-artwork {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 240px;
+    padding: 1.5rem;
+    background: var(--secondary);
+}
+.design-artwork img {
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: 460px;
+    object-fit: contain;
+    box-shadow: 0 8px 25px rgba(2,6,23,0.18);
+}
+.design-card:first-child .design-artwork img {
+    width: min(100%, 830px);
+    max-height: initial;
+}
+.design-card figcaption { padding: 1.5rem; }
+.design-card figcaption h3 { margin: .25rem 0 .65rem; font-size: 1.3rem; }
+.design-card figcaption p { color: var(--text-muted); line-height: 1.65; }
+.design-index {
+    color: var(--accent-light);
+    font-size: .8rem;
+    font-weight: 600;
+    letter-spacing: .09em;
+}
+@media (max-width: 768px) {
+    .design-overview, .design-gallery { grid-template-columns: minmax(0, 1fr); }
+    .design-card:first-child { grid-column: auto; }
+    .design-artwork { min-height: 0; padding: 1rem; }
+}
