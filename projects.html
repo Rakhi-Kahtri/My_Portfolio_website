@@ -3,11 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Selected projects by Rakhi Khatri, including Beacon AI, QuestGuardAI, Street Chase 2D, Power BI dashboards, software development and NUVEXA brand identity.">
+    <meta name="description" content="Projects by Rakhi Khatri: agentic AI, restaurant sales forecasting, Power BI analytics, mobile and software development, and NUVEXA visual identity.">
     <title>Projects - Rakhi Khatri</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&amp;family=DM+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -34,10 +34,11 @@
 
     <section class="content-section">
         <div class="container">
-            <h2 class="project-section-title" id="ai-projects">AI &amp; Automation</h2>
+            <p class="project-gallery-note">Select a project card to open its public code, dashboard files or design gallery. Illustrated covers are project branding, not screenshots or actual data visualizations.</p>
+<h2 class="project-section-title" id="ai-projects">AI &amp; Automation</h2>
             <div class="projects-grid" aria-labelledby="ai-projects">
-                <div class="project-card">
-                    <div class="project-image" aria-hidden="true">🎙️</div>
+                <div class="project-card" id="beacon-ai">
+                    <div class="project-image project-thumbnail"><img src="assets/project-thumbnails/beacon-ai.webp" alt="" width="840" height="473" loading="lazy" decoding="async"></div>
                     <div class="project-content">
                         <h3 class="project-title">Beacon AI — Accessible E-Commerce &amp; Voice Assistant</h3>
                         <p class="project-badge">Final Year Project · In Progress</p>
@@ -51,11 +52,12 @@
                                 <li>Developing accessible shopping interactions and backend services</li>
                             </ul>
                         </div>
-                    </div>
+                    <p class="project-availability">Final year project · repository private while in development</p>
+</div>
                 </div>
 
-                <div class="project-card">
-                    <div class="project-image" aria-hidden="true">🤖</div>
+                <div class="project-card project-card-clickable" id="questguard">
+                    <div class="project-image project-thumbnail"><img src="assets/project-thumbnails/questguard.webp" alt="" width="840" height="473" loading="lazy" decoding="async"></div>
                     <div class="project-content">
                         <h3 class="project-title">QuestGuardAI — Multi-Agent Civic Engagement App</h3>
                         <p class="project-badge">Team Project</p>
@@ -70,11 +72,12 @@
                                 <li>Human-in-the-loop parental approval and gamified XP and badge rewards</li>
                             </ul>
                         </div>
-                    </div>
+                    <a class="btn btn-secondary project-link project-card-link" href="https://github.com/VarshaKeswani25/QuestGuardAI/tree/main/backend" target="_blank" rel="noopener noreferrer" aria-label="View project code — QuestGuardAI — Multi-Agent Civic Engagement App">View project code ↗</a>
+</div>
                 </div>
 
-                <div class="project-card">
-                    <div class="project-image" aria-hidden="true">🎮</div>
+                <div class="project-card" id="street-chase">
+                    <div class="project-image project-thumbnail"><img src="assets/project-thumbnails/street-chase.webp" alt="" width="840" height="473" loading="lazy" decoding="async"></div>
                     <div class="project-content">
                         <h3 class="project-title">Street Chase 2D — Hack Day Game</h3>
                         <p class="project-badge">2nd Place · November 2026</p>
@@ -90,15 +93,35 @@
                                 <li>Second place at Hack Day 2026</li>
                             </ul>
                         </div>
-                    </div>
+                    <p class="project-availability">Hack Day 2nd place · prototype showcase</p>
+</div>
                 </div>
 
             </div>
 
             <h2 class="project-section-title" id="analytics-projects">Data Science &amp; Analytics</h2>
             <div class="projects-grid" aria-labelledby="analytics-projects">
-                <div class="project-card">
-                    <div class="project-image">📊</div>
+                <div class="project-card project-card-clickable" id="sales-forecasting">
+<div class="project-image project-thumbnail"><img src="assets/project-thumbnails/sales-forecasting.webp" alt="" width="840" height="473" loading="lazy" decoding="async"></div>
+<div class="project-content">
+<h3 class="project-title">AI Sales Forecasting Model for Restaurant Chains</h3>
+<p class="project-badge">SafeX Solutions · AI/ML Internship · Team Project</p>
+<p class="project-tech">Python · scikit-learn · Random Forest · LangChain · Gemini · FAISS</p>
+<p class="project-description">Collaborated in a seven-member team during my six-week AI/ML internship at SafeX Solutions to develop an end-to-end sales forecasting prototype for multi-branch restaurant operations. The system forecasts sales for a selected branch and time horizon, visualizes predictions, and generates AI explanations grounded in numeric results.</p>
+<div class="project-highlights">
+<h4>Highlights:</h4>
+<ul>
+<li>Branch and forecast-horizon validation</li>
+<li>Calendar, lag and rolling features with leakage-aware preprocessing</li>
+<li>Random Forest Regression and chronological evaluation using MAE, RMSE and sMAPE</li>
+<li>RAG-based natural-language explanations using LangChain and Google Gemini</li>
+</ul>
+</div>
+<a class="btn btn-secondary project-link project-card-link" href="https://github.com/Aima235/AI-Sales-Forcasting-Model" target="_blank" rel="noopener noreferrer" aria-label="View on GitHub — AI Sales Forecasting Model for Restaurant Chains">View on GitHub ↗</a>
+</div>
+</div>
+<div class="project-card project-card-clickable" id="employee-attrition">
+                    <div class="project-image project-thumbnail"><img src="assets/project-thumbnails/employee-attrition.webp" alt="" width="840" height="473" loading="lazy" decoding="async"></div>
                     <div class="project-content">
                         <h3 class="project-title">Employee Attrition Dashboard</h3>
                         <p class="project-tech">Power BI • Data Analytics • Visualization</p>
@@ -112,11 +135,12 @@
                                 <li>Predictive insights for workforce planning</li>
                             </ul>
                         </div>
-                    </div>
+                    <a class="btn btn-secondary project-link project-card-link" href="https://github.com/Rakhi-Kahtri/Market-Brains-DA-Internship" target="_blank" rel="noopener noreferrer" aria-label="View dashboard files — Employee Attrition Dashboard">View dashboard files ↗</a>
+</div>
                 </div>
 
-                <div class="project-card">
-                    <div class="project-image">🛫</div>
+                <div class="project-card project-card-clickable" id="bird-strike">
+                    <div class="project-image project-thumbnail"><img src="assets/project-thumbnails/bird-strike.webp" alt="" width="840" height="473" loading="lazy" decoding="async"></div>
                     <div class="project-content">
                         <h3 class="project-title">Bird Strike Rate Visualization</h3>
                         <p class="project-tech">Power BI • Aviation Safety • Data Analysis</p>
@@ -130,18 +154,38 @@
                                 <li>Seasonal trend identification</li>
                             </ul>
                         </div>
-                    </div>
+                    <a class="btn btn-secondary project-link project-card-link" href="https://github.com/Rakhi-Kahtri/Market-Brains-DA-Internship-2" target="_blank" rel="noopener noreferrer" aria-label="View dashboard files — Bird Strike Rate Visualization">View dashboard files ↗</a>
+</div>
                 </div>
 
             </div>
 
             <h2 class="project-section-title" id="software-projects">Software Development</h2>
             <div class="projects-grid" aria-labelledby="software-projects">
-                <div class="project-card">
-                    <div class="project-image">📱</div>
+                <div class="project-card project-card-clickable" id="movie-explorer">
+<div class="project-image project-thumbnail"><img src="assets/project-thumbnails/movie-explorer.webp" alt="" width="840" height="473" loading="lazy" decoding="async"></div>
+<div class="project-content">
+<h3 class="project-title">Movie Explorer — Movie Discovery Mobile App</h3>
+<p class="project-badge">Academic Team Project</p>
+<p class="project-tech">React Native (Expo) · JavaScript · TMDB API · AsyncStorage</p>
+<p class="project-description">Developed a cross-platform movie discovery application with Humaira Bibi and Sanjna Khatwani. The app lets users explore trending films, search by title and genre, view movie details and cast information, bookmark favourites, and watch trailers.</p>
+<p class="project-team"><strong>Teammates:</strong> Humaira Bibi and Sanjna Khatwani.</p>
+<div class="project-highlights">
+<h4>Highlights:</h4>
+<ul>
+<li>Trending movies and API-powered search and genre filtering</li>
+<li>Movie details, cast information and trailer playback</li>
+<li>Persistent login sessions and saved bookmarks using AsyncStorage</li>
+</ul>
+</div>
+<a class="btn btn-secondary project-link project-card-link" href="https://github.com/Rakhi-Kahtri/Movie_Explorer" target="_blank" rel="noopener noreferrer" aria-label="View on GitHub — Movie Explorer — Movie Discovery Mobile App">View on GitHub ↗</a>
+</div>
+</div>
+<div class="project-card project-card-clickable" id="social-media-feed">
+                    <div class="project-image project-thumbnail"><img src="assets/project-thumbnails/social-media-feed.webp" alt="" width="840" height="473" loading="lazy" decoding="async"></div>
                     <div class="project-content">
                         <h3 class="project-title">Social Media Feed Management System</h3>
-                        <p class="project-tech">Java • OOP • Data Structures & Algorithms</p>
+                        <p class="project-tech">Java • OOP • Data Structures &amp; Algorithms</p>
                         <p class="project-description">Object-oriented social media management system implementing advanced data structures and algorithms for efficient content handling. Built with clean architecture principles and design patterns for scalability and maintainability.</p>
                         <div class="project-highlights">
                             <div style="background: rgba(249, 115, 22, 0.1); border-left: 3px solid var(--accent); padding: 0.75rem 1rem; margin-bottom: 1rem; border-radius: 0.25rem;">
@@ -155,11 +199,12 @@
                                 <li>Feed sorting using sorting algorithms</li>
                             </ul>
                         </div>
-                    </div>
+                    <a class="btn btn-secondary project-link project-card-link" href="https://github.com/Rakhi-Kahtri/Social-Media-Feed-Management" target="_blank" rel="noopener noreferrer" aria-label="View on GitHub — Social Media Feed Management System">View on GitHub ↗</a>
+</div>
                 </div>
 
-                <div class="project-card">
-                    <div class="project-image">🎓</div>
+                <div class="project-card project-card-clickable" id="course-registration">
+                    <div class="project-image project-thumbnail"><img src="assets/project-thumbnails/course-registration.webp" alt="" width="840" height="473" loading="lazy" decoding="async"></div>
                     <div class="project-content">
                         <h3 class="project-title">University Course Registration System</h3>
                         <p class="project-tech">C • Linux • OS Concepts • VMware</p>
@@ -176,11 +221,12 @@
                                 <li>Real-time course enrollment updates</li>
                             </ul>
                         </div>
-                    </div>
+                    <a class="btn btn-secondary project-link project-card-link" href="https://github.com/Rakhi-Kahtri/University_course_registration_System" target="_blank" rel="noopener noreferrer" aria-label="View on GitHub — University Course Registration System">View on GitHub ↗</a>
+</div>
                 </div>
 
-                <div class="project-card">
-                    <div class="project-image">🎉</div>
+                <div class="project-card project-card-clickable" id="event-management">
+                    <div class="project-image project-thumbnail"><img src="assets/project-thumbnails/event-management.webp" alt="" width="840" height="473" loading="lazy" decoding="async"></div>
                     <div class="project-content">
                         <h3 class="project-title">Event Management System</h3>
                         <p class="project-tech">PostgreSQL • Web Development • HTTP Methods</p>
@@ -194,11 +240,12 @@
                                 <li>RESTful API implementation</li>
                             </ul>
                         </div>
-                    </div>
+                    <a class="btn btn-secondary project-link project-card-link" href="https://github.com/Rakhi-Kahtri/Event-Management-System" target="_blank" rel="noopener noreferrer" aria-label="View on GitHub — Event Management System">View on GitHub ↗</a>
+</div>
                 </div>
 
-                <div class="project-card">
-                    <div class="project-image">📦</div>
+                <div class="project-card project-card-clickable" id="inventory-management">
+                    <div class="project-image project-thumbnail"><img src="assets/project-thumbnails/inventory-management.webp" alt="" width="840" height="473" loading="lazy" decoding="async"></div>
                     <div class="project-content">
                         <h3 class="project-title">Inventory Management System</h3>
                         <p class="project-tech">PHP • MySQL • CRUD Operations</p>
@@ -212,11 +259,12 @@
                                 <li>Sales and purchase order processing</li>
                             </ul>
                         </div>
-                    </div>
+                    <a class="btn btn-secondary project-link project-card-link" href="https://github.com/Rakhi-Kahtri/Inventory_Management_System" target="_blank" rel="noopener noreferrer" aria-label="View on GitHub — Inventory Management System">View on GitHub ↗</a>
+</div>
                 </div>
 
-                <div class="project-card">
-                    <div class="project-image">✍️</div>
+                <div class="project-card project-card-clickable" id="blogsphere">
+                    <div class="project-image project-thumbnail"><img src="assets/project-thumbnails/blogsphere.webp" alt="" width="840" height="473" loading="lazy" decoding="async"></div>
                     <div class="project-content">
                         <h3 class="project-title">BlogSphere</h3>
                         <p class="project-tech">Laravel • PHP • MySQL • MVC Architecture</p>
@@ -230,13 +278,14 @@
                                 <li>Admin panel for user and post management</li>
                             </ul>
                         </div>
-                    </div>
+                    <a class="btn btn-secondary project-link project-card-link" href="https://github.com/Rakhi-Kahtri/BlogSphere" target="_blank" rel="noopener noreferrer" aria-label="View on GitHub — BlogSphere">View on GitHub ↗</a>
+</div>
                 </div>
             </div>
 
             <h2 class="project-section-title" id="creative-projects">Creative Portfolio</h2>
             <div class="projects-grid" aria-labelledby="creative-projects">
-                <div class="project-card">
+                <div class="project-card project-card-clickable" id="nuvexa">
                     <div class="project-image brand-preview">
                         <img src="assets/nuvexa-logo.png" alt="NUVEXA Smart Tech Solutions logo — orange abstract N symbol and dark wordmark" width="1551" height="532" loading="lazy">
                     </div>
@@ -255,11 +304,11 @@
                                 <li>Explored geometric and curved layout variations</li>
                             </ul>
                         </div>
-                        <a class="btn btn-primary project-link" href="nuvexa.html">View the design gallery</a>
+                        <a class="btn btn-primary project-link project-card-link" href="nuvexa.html">View the design gallery</a>
                     </div>
                 </div>
 
-                <div class="project-card">
+                <div class="project-card project-card-clickable" id="creative-work">
                     <div class="project-image" aria-hidden="true">🎨</div>
                     <div class="project-content">
                         <h3 class="project-title">Graphic Design &amp; Visual Communication</h3>
@@ -273,7 +322,7 @@
                                 <li>Website headers and banners</li>
                             </ul>
                         </div>
-                        <a class="btn btn-secondary project-link" href="https://www.linkedin.com/in/rakhi-khatri-586463335" target="_blank" rel="noopener noreferrer">View my design work on LinkedIn</a>
+                        <a class="btn btn-secondary project-link project-card-link" href="https://www.linkedin.com/in/rakhi-khatri-586463335" target="_blank" rel="noopener noreferrer">View my design work on LinkedIn</a>
                     </div>
                 </div>
 

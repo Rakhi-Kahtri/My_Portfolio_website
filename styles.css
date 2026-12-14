@@ -968,3 +968,62 @@ footer {
     .design-card:first-child { grid-column: auto; }
     .design-artwork { min-height: 0; padding: 1rem; }
 }
+
+/* Linked project cards and optimized illustrated portfolio covers */
+.project-gallery-note {
+    color: var(--text-muted);
+    line-height: 1.65;
+    margin-bottom: 1.25rem;
+}
+.project-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+.project-card .project-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+.project-image.project-thumbnail {
+    height: auto;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    background: var(--secondary);
+}
+.project-thumbnail img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.project-card .project-highlights { margin-bottom: 1.25rem; }
+.project-card-link {
+    align-self: flex-start;
+    margin-top: auto;
+    padding: .75rem 1.1rem;
+}
+.project-card-link::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    border-radius: 1rem;
+}
+.project-card-clickable { cursor: pointer; }
+.project-card-clickable:focus-within {
+    outline: 2px solid var(--accent-light);
+    outline-offset: 4px;
+}
+.project-card:not(.project-card-clickable):hover {
+    transform: none;
+    box-shadow: none;
+    border-color: var(--border);
+}
+.project-availability {
+    color: var(--text-muted);
+    font-size: .9rem;
+    margin-top: auto;
+}
+
+.project-card-link:hover { transform: none; }
